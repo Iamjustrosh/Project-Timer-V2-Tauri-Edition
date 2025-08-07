@@ -41,7 +41,7 @@ bun install
 
 # Start development mode
 bun run tauri dev
-
+```
 ### 🧶 Option 2: Using npm
 ```bash
 
