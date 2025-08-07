@@ -52,7 +52,7 @@ npm install
 # Start development mode
 npm run tauri dev
 
-
+```
 🔨 Build the App
 ```bash
 
